@@ -1,0 +1,29 @@
+{
+  "patient_data": {
+    "patient_id": "PT-MOCK-AVG",
+    "cycle_day": 1,
+    "baseline_metrics": {
+      "afc": 27, 
+      "fsh_iu_l": 5.208,
+      "amh_pmol_l": 35.4
+    },
+    "daily_hormones": {
+      "estradiol_pg_ml": null, 
+      "progesterone_ng_ml": null 
+    },
+    "ultrasound_follicles_mm": {
+      "right_ovary": [
+        {"id": "R1", "size": null},
+        {"id": "R2", "size": null}
+      ],
+      "left_ovary": [
+        {"id": "L1", "size": null},
+        {"id": "L2", "size": null}
+      ]
+    },
+    "agent_flags": {
+      "ohss_risk": false,
+      "trigger_criteria_met": false
+    }
+  }
+}
